@@ -13,9 +13,12 @@ python src\main.py ff7r_file [ue4_18_file] save_folder [--mode=mode] [options]
 - `save_folder`: New uasset files will be generated here.
 - `mode`: The following modes are available.
    - `import`: Imports LODs and bones. Default mode. This mode has some bugs. Please use with `--only_mesh` option.
+   - `export`: Exports gltf mesh.
    - `dumpBuffers`: Dumps buffers LODs have.
    - `valid`: Checks if the script can parse or not.
 - `--verbose`: Shows log.
 - `--only_mesh`: Does not import bones.
 - `--dont_remove_KDI`: Does not remove KDI buffers.
 - `--author=*`: Embeds your name into uassets. You can check the author name with valid mode.
+- `--only_phy_bones`: Does not import bones except phy bones.
+- `--ignore_material_names`: Ignores material name conflictions.
